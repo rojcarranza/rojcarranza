@@ -20,38 +20,6 @@
 
 <br/>
 
-<h3 align="center">🧰 Tech Stack</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,go,js,ts,angular,react,nodejs,postgres,aws,azure,git,linux,docker,kubernetes,terraform&perline=8" alt="Tech stack icons" />
-</p>
-
-<h3 align="center">☁️ Certifications</h3>
- 
-<p align="center">
-  <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-0f172a?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" />
-  <img src="https://img.shields.io/badge/Azure-AZ--900_Fundamentals-0f172a?style=for-the-badge&logo=microsoftazure&logoColor=0078D4" />
-</p>
-
-
-<h3 align="center">🎯 What I Do</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="200"><b>🖥️ Front-end</b><br/><sub>Clean, fast, user-friendly UIs</sub></td>
-    <td align="center" width="200"><b>⚙️ Back-end</b><br/><sub>APIs and reliable services</sub></td>
-    <td align="center" width="200"><b>📊 Data</b><br/><sub>Pipelines and data engineering</sub></td>
-    <td align="center" width="200"><b>🚀 DevOps</b><br/><sub>Automation, CI/CD, infrastructure</sub></td>
-  </tr>
-</table>
-
-<!-- <h3 align="center">📈 GitHub Stats</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rojcarranza&show_icons=true&theme=tokyonight&hide_border=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rojcarranza&layout=compact&theme=tokyonight&hide_border=true" height="160" />
-</p> -->
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rojcarranza&theme=tokyonight&hide_border=true" />
 </p>
