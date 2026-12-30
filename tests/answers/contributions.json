@@ -1,0 +1,48 @@
+{
+  "user": "rojcarranza",
+  "leave_out": {
+    "labels": ["registry listing"],
+    "items": []
+  },
+  "projects": [
+    { "name": "sherpa-onnx", "repositories": ["k2-fsa/sherpa-onnx"], "logo": "logos/sherpa-onnx.png" },
+    { "name": "Tailscale", "repositories": ["tailscale/tailscale"], "logo": "logos/tailscale.png" },
+    { "name": "Infinitary", "repositories": ["infinitary-labs/infinitary-apps"], "logo": "logos/infinitary.png" },
+    { "name": "swift-syntax", "repositories": ["swiftlang/swift-syntax"], "logo": "logos/swift-syntax.png" },
+    { "name": "confluence-cli", "repositories": ["pchuri/confluence-cli"] },
+    { "name": "Git", "repositories": ["gitgitgadget/git", "git/git"], "logo": "logos/git.png" },
+    { "name": "Bats", "repositories": ["bats-core/bats-core", "bats-hardened/bats-core"], "logo": "logos/bats.png" },
+    { "name": "cargo-dist", "repositories": ["axodotdev/cargo-dist"], "logo": "logos/cargo-dist.png" },
+    { "name": "mise", "repositories": ["jdx/mise"] }
+  ],
+  "sentences": {
+    "k2-fsa/sherpa-onnx#4615": "Rust builds work again after a cache leaves the library folder empty",
+    "tailscale/tailscale#23492": "Clear an old DNS warning once a later DNS update works",
+    "infinitary-labs/infinitary-apps#3658": "End programs that a closed task left running on Linux",
+    "infinitary-labs/infinitary-apps#3419": "Clear all notes about merged work in one press",
+    "swiftlang/swift-syntax#3558": "Report two code layouts that Swift's compiler rejects and this parser accepts",
+    "gitgitgadget/git#2402": "Stop dry-run pushes with push options from dying without a message",
+    "gitgitgadget/git#2400": "Stop a filtered fetch in a shallow repository from starting itself without end",
+    "pchuri/confluence-cli#309": "Keep code and noformat blocks when a page is read as Markdown or text",
+    "bats-core/bats-core#1339": "Keep the whole JUnit report on macOS when a test prints invalid UTF-8",
+    "axodotdev/cargo-dist#2625": "Quote the path the shell installer prints, so it works in Git Bash on Windows"
+  },
+  "supporting": [
+    {
+      "text": "Reported three bugs that have since been fixed",
+      "items": ["infinitary-labs/infinitary-apps#2297", "infinitary-labs/infinitary-apps#1575", "infinitary-labs/infinitary-apps#133"]
+    },
+    {
+      "text": "Traced the cause of a bug wndrk reported, and measured one i098 reported",
+      "items": ["infinitary-labs/infinitary-apps#2374", "infinitary-labs/infinitary-apps#1958"]
+    },
+    {
+      "text": "Tested a timeout fix by Wuodan and wrote a test it was missing",
+      "items": ["bats-core/bats-core#1270", "bats-hardened/bats-core#46"]
+    },
+    {
+      "text": "Reported installs that fail while GitHub is briefly unreachable",
+      "items": ["jdx/mise#17875"]
+    }
+  ]
+}
