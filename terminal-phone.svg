@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="504" viewBox="0 0 360 504" role="img" aria-label="Terminal window introducing Roj Carranza, Senior Software, DevOps and AI Engineer">
+  <style>
+    text { font-family: 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 13px; }
+    .p { fill: #22c55e; }
+    .c { fill: #e6edf3; }
+    .k { fill: #79c0ff; }
+    .v { fill: #ffa657; }
+    .s { fill: #a5d6ff; }
+    .d { fill: #8b949e; }
+    .ln { opacity: 0; animation: show 0.01s forwards; }
+    .cursor { animation: blink 1s steps(1) infinite; fill: #22c55e; }
+    @keyframes show { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+
+  <defs>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c55e" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <!-- window -->
+  <rect x="2" y="2" width="356" height="500" rx="12" fill="#0d1117" stroke="url(#glow)" stroke-width="2"/>
+  <path d="M2 14 a12 12 0 0 1 12 -12 h332 a12 12 0 0 1 12 12 v30 h-356 z" fill="#161b22"/>
+  <circle cx="22" cy="24" r="6" fill="#ff5f56"/>
+  <circle cx="42" cy="24" r="6" fill="#ffbd2e"/>
+  <circle cx="62" cy="24" r="6" fill="#27c93f"/>
+  <text x="180" y="29" text-anchor="middle" class="d" style="font-size:13px">roj@dev: ~</text>
+
+  <!-- lines -->
+  <g>
+    <text class="ln" style="animation-delay:0.10s" x="20" y="74"><tspan class="p">roj@dev:~$</tspan> <tspan class="c">whoami</tspan></text>
+    <text class="ln" style="animation-delay:0.15s" x="20" y="95"><tspan class="s">Roj Carranza</tspan></text>
+    <text class="ln" style="animation-delay:0.20s" x="20" y="128"><tspan class="p">roj@dev:~$</tspan> <tspan class="c">cat about.yml</tspan></text>
+    <text class="ln" style="animation-delay:0.25s" x="20" y="149"><tspan class="k">role:</tspan></text>
+    <text class="ln" style="animation-delay:0.30s" x="35.6" y="170"><tspan class="v">Senior Software, DevOps</tspan></text>
+    <text class="ln" style="animation-delay:0.35s" x="35.6" y="191"><tspan class="v">and AI Engineer</tspan></text>
+    <text class="ln" style="animation-delay:0.40s" x="20" y="212"><tspan class="k">domains:</tspan></text>
+    <text class="ln" style="animation-delay:0.45s" x="35.6" y="233"><tspan class="s">[full-stack, front-end, back-end,</tspan></text>
+    <text class="ln" style="animation-delay:0.50s" x="43.4" y="254"><tspan class="s">devops, data]</tspan></text>
+    <text class="ln" style="animation-delay:0.55s" x="20" y="275"><tspan class="k">based_in:</tspan> <tspan class="v">Netherlands</tspan></text>
+    <text class="ln" style="animation-delay:0.60s" x="20" y="308"><tspan class="p">roj@dev:~$</tspan> <tspan class="c">echo $MOTTO</tspan></text>
+    <text class="ln" style="animation-delay:0.65s" x="20" y="329"><tspan class="s">Automate the boring stuff.</tspan></text>
+    <text class="ln" style="animation-delay:0.70s" x="20" y="350"><tspan class="s">Ship the good stuff.</tspan></text>
+    <text class="ln" style="animation-delay:0.75s" x="20" y="383"><tspan class="p">roj@dev:~$</tspan> <tspan class="c">./collaborate.sh</tspan></text>
+    <text class="ln" style="animation-delay:0.80s" x="20" y="404"><tspan class="p">&gt;</tspan> <tspan class="c">Let's collaborate and make</tspan></text>
+    <text class="ln" style="animation-delay:0.85s" x="35.6" y="425"><tspan class="c">a positive impact together!</tspan></text>
+    <text class="ln" style="animation-delay:0.90s" x="20" y="446"><tspan class="p">&gt;</tspan> <tspan class="d">status: open to ideas,</tspan></text>
+    <text class="ln" style="animation-delay:0.95s" x="35.6" y="467"><tspan class="d">open source, and good conversations</tspan></text>
+    <rect class="cursor ln" style="animation-delay:1.00s" x="20" y="478" width="8" height="3"/>
+  </g>
+</svg>
