@@ -37,7 +37,7 @@ Work in projects I don't own, with the state GitHub shows for it.
 </ul>
 </details>
 
-<sub><a href="https://github.com/search?q=author%3Arojcarranza%20is%3Apr%20-user%3Arojcarranza&amp;type=pullrequests">All my pull requests elsewhere</a> · Checked in December 2026</sub>
+<sub><a href="https://github.com/search?q=author%3Arojcarranza%20is%3Apr%20-user%3Arojcarranza&amp;type=pullrequests">All my pull requests elsewhere</a> · Checked in January 2027</sub>
 <!-- contributions:end -->
 
 <br/>
